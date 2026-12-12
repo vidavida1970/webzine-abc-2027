@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>출판N 웹진 시안 A·B·C</title>
+<meta name="claude:search" content="출판 전문 웹진 출판N의 메인 화면 시안 세 가지(A 풀블리드형, B 글자 속 사진형, C 아카이브형)와 기사 화면 두 편을 모은 표지입니다. 카드를 눌러 각 시안을 열고, 비교표에서 첫 화면 · 내린 화면 · 기사 이동 · 지난 호 방식을 견주어 봅니다.">
+<style>
+@font-face{font-family:"Pretendard";src:url(a/fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#EEF3FA;color:#1B2433;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:64px 28px 80px}
+.top{display:flex;align-items:center;gap:16px}
+.top img{height:56px}
+.top span{padding-left:16px;border-left:1px solid #C9D3E2;font-size:15px;font-weight:700;color:#003084}
+h1{margin-top:36px;font-size:44px;line-height:1.3;font-weight:800;letter-spacing:-.03em}
+h1 b{color:#003084}
+h1 i{font-style:normal;color:#EA5519}
+.lede{margin-top:14px;font-size:18px;line-height:1.7;color:#3E4756}
+h2{margin-top:64px;font-size:22px;font-weight:800;display:flex;align-items:baseline;gap:12px}
+h2 small{font-size:14px;font-weight:500;color:#6B7585}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px}
+.card{display:block;border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 10px 30px rgba(11,31,79,.08);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(11,31,79,.16)}
+.card .ph{aspect-ratio:16/10;overflow:hidden;background:#dfe6f0}
+.card .ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
+.card:hover .ph img{transform:scale(1.03)}
+.card .in{padding:24px 26px 26px}
+.tag{display:inline-block;padding:5px 12px;border-radius:999px;background:#003084;color:#fff;font-size:13px;font-weight:700}
+.tag.o{background:#fff;color:#003084;box-shadow:inset 0 0 0 1.5px #003084}
+.tag.s{background:#0773B5}
+.card h3{margin-top:12px;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.card p{margin-top:8px;font-size:15px;line-height:1.7;color:#3E4756}
+.card .go{display:inline-flex;margin-top:16px;font-size:15px;font-weight:700;color:#003084}
+.card .go::after{content:"→";margin-left:8px;transition:transform .3s}
+.card:hover .go::after{transform:translateX(4px)}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid.three .card{display:flex;flex-direction:column}
+.grid.three .in{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:22px 22px 24px}
+.grid.three h3{font-size:21px;line-height:1.35}
+.grid.three .go{margin-top:auto;padding-top:16px}
+.tag.c{background:#1F4C23}
+h2{flex-wrap:wrap}h2 small{flex:0 1 auto}
+.cmp{width:100%;margin-top:20px;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:15px;line-height:1.6}
+.cmp th,.cmp td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid #DFE6F0}
+.cmp thead th{border-top:0;font-size:16px;font-weight:800;color:#003084}
+.cmp tbody th{width:110px;font-weight:700;color:#003084;white-space:nowrap}
+.cmp td{color:#3E4756}
+.cmp td b{color:#B9400F}
+a:focus-visible{outline:3px solid #EA5519;outline-offset:3px}
+.links{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.links a{padding:8px 14px;border-radius:999px;background:#EEF3FA;font-size:14px;font-weight:600;color:#003084}
+.links a:hover{background:#003084;color:#fff}
+.notes{margin-top:20px;padding:26px 30px;border-radius:16px;background:#fff}
+.notes li{margin-left:18px;padding:5px 0;font-size:15px;line-height:1.7;color:#3E4756}
+.notes b{color:#1B2433}
+.foot{margin-top:40px;font-size:13px;color:#6B7585}
+@media (max-width:980px){.grid.three{grid-template-columns:1fr}}
+@media (max-width:760px){.cmp,.cmp tbody,.cmp tr,.cmp td,.cmp tbody th{display:block;width:auto}.cmp thead{display:none}.cmp tbody th{padding-bottom:4px;font-size:16px}.cmp td{border-top:0;padding:4px 18px}.cmp td::before{content:attr(data-l);display:inline-block;width:62px;font-weight:700;color:#1B2433}.cmp td:last-child{padding-bottom:14px}.wrap{padding:40px 18px 60px}h1{font-size:30px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><img src="a/img/masthead_navy.png" alt="출판N"><span>2027 웹진 제작 제안 · 디자인 시안</span></div>
+  <h1><b>출판N</b> 웹진 시안 3종<br>메인 화면과 기사 화면 <i>2편</i></h1>
+  <p class="lede">세 시안 모두 제안서 Vol.70 커버스토리 「AI가 읽은 책, 보상은?」을 첫 화면에 두었습니다. A · B의 나머지 메뉴는 현재 Vol.68 기사 제목, C의 Vol.70~75는 제안서 구성안입니다.<br>기사 화면은 세 시안에 함께 쓰는 새 기사 구조로 만들었습니다.</p>
+
+  <h2>메인 화면 <small>세 안 모두 실제로 동작하는 HTML · PC와 휴대폰 모두</small></h2>
+  <div class="grid three">
+    <div class="card">
+      <a href="a/index.html"><div class="ph"><img src="thumb/a.jpg" alt="시안 A 첫 화면"></div></a>
+      <div class="in">
+        <span class="tag">시안 A · 풀블리드형</span>
+        <h3><a href="a/index.html">사진 전면 + 흰 제목 카드</a></h3>
+        <p>지금 메인의 「제목이 사진 위에 겹치는」 문제를 흰 카드로 풀었습니다. 표지 3장이 넘어가고 오른쪽 아래 「먼저 읽기」가 이어집니다.</p>
+        <a class="go" href="a/index.html">시안 A 열기</a>
+        <div class="links"><a href="a/article_cover.html">커버스토리 기사</a><a href="a/article_inside.html">인터뷰 기사</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="b/index.html"><div class="ph"><img src="thumb/b.jpg" alt="시안 B 첫 화면"></div></a>
+      <div class="in">
+        <span class="tag o">시안 B · 글자 속 사진형</span>
+        <h3><a href="b/index.html">「읽+힘」 글자 속 사진, 내리면 전면으로</a></h3>
+        <p>큰 「읽+힘」 글자 안에 표지 사진을 담고, 화면을 내리면 글자가 사라지며 사진이 드러납니다. 제목과 「먼저 읽기」는 사진과 겹치지 않게 오른쪽에 둡니다.</p>
+        <a class="go" href="b/index.html">시안 B 열기</a>
+        <div class="links"><a href="b/article_cover.html">커버스토리 기사</a><a href="b/article_inside.html">인터뷰 기사</a></div>
+      </div>
+    </div>
+    <div class="card">
+      <a href="c/index.html"><div class="ph"><img src="thumb/c.jpg" alt="시안 C 첫 화면"></div></a>
+      <div class="in">
+        <span class="tag c">시안 C · 아카이브형</span>
+        <h3><a href="c/index.html">호 표지를 넘기며 지난 호까지</a></h3>
+        <p>호 표지 한 장이 한 화면을 채우고, 내리면 다음 호 표지가 이어집니다. 「전체 (12)」 서랍과 지난 호 목록에서 원하는 호와 PDF로 이동합니다.</p>
+        <a class="go" href="c/index.html">시안 C 열기</a>
+        <div class="links"><a href="c/vol-70.html?intro=0">Vol.70 콘텐츠</a><a href="c/past.html?intro=0">지난 호 목록</a></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>세 시안 비교 <small>주황 글자가 안별 특징</small></h2>
+  <table class="cmp">
+    <thead><tr><th></th><th>시안 A · 풀블리드형</th><th>시안 B · 글자 속 사진형</th><th>시안 C · 아카이브형</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">첫 화면</th><td data-l="시안 A"><b>표지 사진 전면 · 흰 제목 카드</b></td><td data-l="시안 B">「읽+힘」 글자 속 사진 · 제목 분리</td><td data-l="시안 C">호 표지 한 장을 한 화면에</td></tr>
+      <tr><th scope="row">내린 화면</th><td data-l="시안 A">이번 호의 낱말 · 기사 6편 모자이크</td><td data-l="시안 B"><b>글자가 커지며 표지 사진 전면으로</b></td><td data-l="시안 C">다음 호 표지 → 2026년 지난 호 표지</td></tr>
+      <tr><th scope="row">기사 이동</th><td data-l="시안 A">첫 화면 읽기 단추 · 먼저 읽기 3편</td><td data-l="시안 B">읽기 단추 · 먼저 읽기 오른쪽 고정</td><td data-l="시안 C">표지 → 기사 9편 목록 → 기사</td></tr>
+      <tr><th scope="row">지난 호</th><td data-l="시안 A">「호별 보기」 메뉴에서 이동</td><td data-l="시안 B">「호별 보기」 메뉴에서 이동</td><td data-l="시안 C"><b>「전체 (12)」 서랍 · 지난 호 PDF</b></td></tr>
+    </tbody>
+  </table>
+
+  <h2>기사 화면 <small>세 시안 공통 · 제안서 기사 구조 적용</small></h2>
+  <div class="grid">
+    <a class="card" href="a/article_cover.html">
+      <div class="ph"><img src="a/img/cv_hero.jpg" alt="서가의 책등이 빛 입자로 흩어져 서버실로 흘러가는 장면"></div>
+      <div class="in"><span class="tag">커버스토리 · Vol.70 제안</span><h3>AI가 읽은 책, 보상은?</h3><p>새로 쓴 기사(본문 약 2,500자)와 이미지 3장. 한눈에 3줄 · 읽는 시간, 숫자로 읽는 출판, 실무 메모, 이어 읽기, 다시 읽는 출판N, 독자가 묻고.</p><span class="go">기사 화면 열기</span></div>
+    </a>
+    <a class="card" href="a/article_inside.html">
+      <div class="ph"><img src="a/img/mk_01.jpg" alt="서가 앞에 선 손민규 MD" style="object-position:50% 25%"></div>
+      <div class="in"><span class="tag s">인(人)사이드 · Vol.68</span><h3>[인터뷰] 손민규 예스24 인문 MD</h3><p>Vol.68 기사를 같은 구조로 줄여 다시 짠 화면. 문답 요약 · 독서율 도표 · 실무 메모. 사진은 Vol.68 게재 사진, 원문 링크 포함.</p><span class="go">기사 화면 열기</span></div>
+    </a>
+  </div>
+
+  <h2>알아 둘 점</h2>
+  <ul class="notes">
+    <li><b>제안용 디자인 시안</b>입니다. 한국출판문화산업진흥원 공식 웹진이 아니며 모든 쪽에 검색 제외(noindex)를 넣었습니다.</li>
+    <li>인터뷰 기사 사진은 <b>출판N Vol.68 게재 사진</b>입니다.</li>
+    <li>시안 C의 <b>Vol.71~75 표지와 목록</b>은 제안 구성 예시이며, 2026년 호는 진흥원 누리집의 원문과 PDF로 연결됩니다.</li>
+    <li>Vol.68 기사 카드 가운데 화면을 만들지 않은 것은 <b>출판N 원문 기사</b>로 연결됩니다.</li>
+    <li>노란 칸 【 】은 확정 뒤 채울 자리입니다(필자 이름, 성명 날짜, 연락처 등).</li>
+  </ul>
+  <p class="foot">웹진 시안 · 2026. 12.</p>
+</div>
+</body>
+</html>
